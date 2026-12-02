@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Jiahai Huang (Eric-YHS) — Portfolio &amp; Projects</title>
+    <title>Jiahai Huang (Eric-YHS)</title>
     <meta
       name="description"
-      content="Jiahai Huang (Eric-YHS), CS @ Sun Yat-sen University: AI for Science (Molecular Graph Generation), LLM Agents, Full-Stack Systems, and Competitions."
+      content="Jiahai Huang (Eric-YHS), CS at Sun Yat-sen University. Molecular graph generation, LLM agents, web and backend systems."
     />
     <style>
       :root {
@@ -114,7 +114,6 @@
         padding: 24px 20px 80px;
       }
 
-      /* Top bar */
       .topbar {
         display: flex;
         align-items: center;
@@ -169,7 +168,6 @@
         background: var(--bg-subtle);
       }
 
-      /* Hero */
       .hero {
         background: var(--bg-elev);
         border: 1px solid var(--line);
@@ -277,7 +275,6 @@
         color: var(--muted);
       }
 
-      /* Section headers */
       .section-head {
         display: flex;
         align-items: flex-end;
@@ -293,13 +290,6 @@
         letter-spacing: -0.02em;
       }
 
-      .section-head p {
-        margin: 3px 0 0;
-        font-size: 13.5px;
-        color: var(--muted);
-      }
-
-      /* Filter toolbar */
       .toolbar {
         display: flex;
         flex-wrap: wrap;
@@ -370,7 +360,6 @@
         box-shadow: 0 0 0 3px var(--accent-soft);
       }
 
-      /* Project grids */
       .grid {
         display: grid;
         gap: 14px;
@@ -486,7 +475,6 @@
         display: none;
       }
 
-      /* Footer */
       footer {
         margin-top: 56px;
         padding-top: 20px;
@@ -522,7 +510,7 @@
         </a>
         <div class="controls">
           <button id="lang-toggle" class="btn-pill" type="button" aria-label="Toggle language">
-            中文 / EN
+            中文
           </button>
           <button id="theme-toggle" class="btn-pill" type="button" aria-label="Toggle theme">
             Theme
@@ -532,70 +520,59 @@
 
       <header class="hero">
         <div class="hero-eyebrow" data-i18n="eyebrow">
-          CS @ Sun Yat-sen University · Guangzhou, China
+          CS @ Sun Yat-sen University · Guangzhou
         </div>
         <h1>
           Jiahai Huang <span class="handle">@Eric-YHS</span>
         </h1>
         <p class="hero-desc" data-i18n="bio">
-          Researching AI for Science (molecular graph generation &amp; representation learning),
-          building LLM agents &amp; multimodal systems, and shipping full-stack products and high-performance C++/CUDA solvers.
+          I work on molecular graph generation and representation learning, LLM agents, and web or backend systems.
         </p>
         <div class="hero-actions">
           <a class="cta primary" href="https://github.com/Eric-YHS">
-            <span data-i18n="btn_github">GitHub Profile</span>
+            <span data-i18n="btn_github">GitHub</span>
           </a>
           <a class="cta" href="https://github.com/Eric-YHS?tab=repositories">
-            <span data-i18n="btn_repos">All Repositories</span>
+            <span data-i18n="btn_repos">Repositories</span>
           </a>
           <a class="cta" href="http://xiaoeduhub.online">
-            <span data-i18n="btn_demo">Live Demo · Exam Platform</span>
+            <span data-i18n="btn_demo">Exam Platform Demo</span>
           </a>
           <a class="cta" href="mailto:huangjh359@mail2.sysu.edu.cn">
-            <span data-i18n="btn_email">Email Me</span>
+            <span data-i18n="btn_email">Email</span>
           </a>
         </div>
 
         <div class="stats">
           <div class="stat">
             <strong>30+</strong>
-            <span data-i18n="stat_repos">Public Repositories</span>
+            <span data-i18n="stat_repos">Public repos</span>
           </div>
           <div class="stat">
-            <strong>5 Tracks</strong>
-            <span data-i18n="stat_tracks">AI4S · Agents · Full-Stack · Systems · Comp</span>
+            <strong>5 Areas</strong>
+            <span data-i18n="stat_tracks">AI4S · Agents · Web · Systems · Comp</span>
           </div>
           <div class="stat">
             <strong>0.898 / #1</strong>
-            <span data-i18n="stat_quant">BigQuant CSI 300 Factor Team Peak</span>
+            <span data-i18n="stat_quant">BigQuant CSI 300 team peak</span>
           </div>
           <div class="stat">
             <strong>Rank 21</strong>
-            <span data-i18n="stat_imc">IMC 2026 C++/CUDA Mesh Simplification</span>
+            <span data-i18n="stat_imc">IMC 2026 mesh simplification</span>
           </div>
         </div>
       </header>
 
       <section aria-labelledby="featured-heading">
         <div class="section-head">
-          <div>
-            <h2 id="featured-heading" data-i18n="featured_title">Featured Flagships</h2>
-            <p data-i18n="featured_sub">
-              Six representative projects across research depth, AI engineering, full-stack delivery, and competitive optimization.
-            </p>
-          </div>
+          <h2 id="featured-heading" data-i18n="featured_title">Selected Projects</h2>
         </div>
         <div id="featured-grid" class="grid featured"></div>
       </section>
 
       <section aria-labelledby="all-heading">
         <div class="section-head">
-          <div>
-            <h2 id="all-heading" data-i18n="all_title">Project Directory by Track</h2>
-            <p data-i18n="all_sub">
-              Filter by domain or search by keyword, language, or framework to find the exact work you need.
-            </p>
-          </div>
+          <h2 id="all-heading" data-i18n="all_title">All Projects</h2>
         </div>
 
         <div class="toolbar">
@@ -604,7 +581,7 @@
             <input
               id="search-input"
               type="search"
-              placeholder="Search projects, tech stack..."
+              placeholder="Filter by name or stack..."
               aria-label="Search projects"
             />
           </div>
@@ -612,16 +589,16 @@
 
         <div id="projects-grid" class="grid"></div>
         <div id="empty-state" class="empty-state" data-i18n="empty">
-          No matching projects found. Try another keyword or switch track.
+          No matching repositories.
         </div>
       </section>
 
       <footer>
         <span>
-          © Jiahai Huang (<a href="https://github.com/Eric-YHS">Eric-YHS</a>) · Hosted on GitHub Pages
+          Jiahai Huang (<a href="https://github.com/Eric-YHS">Eric-YHS</a>)
         </span>
-        <span data-i18n="footer_note">
-          Single-file, zero-dependency static portfolio · Light &amp; Dark ready
+        <span>
+          <a href="mailto:huangjh359@mail2.sysu.edu.cn">huangjh359@mail2.sysu.edu.cn</a>
         </span>
       </footer>
     </div>
@@ -630,14 +607,14 @@
       <div class="container">
         <h2>Selected Projects</h2>
         <ul>
-          <li><a href="https://github.com/Eric-YHS/MolMSAE">MolMSAE</a> — Multi-scale molecular graph representation learning &amp; autoencoding.</li>
-          <li><a href="https://github.com/Eric-YHS/GraphEncoder">GraphEncoder</a> — Shape-aware 3D molecular encoders &amp; 3D diffusion.</li>
-          <li><a href="https://github.com/Eric-YHS/RARB_plus">RARB_plus</a> — Retrieval-augmented graph generation for retrosynthesis.</li>
-          <li><a href="https://github.com/Eric-YHS/RS-MLLM">RS-MLLM</a> — Remote-sensing multimodal LLM with Multi-LoRA routing.</li>
-          <li><a href="https://github.com/Eric-YHS/ClawFlow">ClawFlow</a> — Lightweight Agent Runtime / AgentOS Kernel.</li>
-          <li><a href="https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program">Postgraduate Exam Mini Program</a> — Full-stack exam prep platform.</li>
-          <li><a href="https://github.com/Eric-YHS/BigQuant">BigQuant</a> — CSI 300 15-min quantitative factor research.</li>
-          <li><a href="https://github.com/Eric-YHS/IMC">IMC</a> — IMC 2026 C++/CUDA 3D mesh simplification solver.</li>
+          <li><a href="https://github.com/Eric-YHS/MolMSAE">MolMSAE</a>: Multi-scale molecular graph representation learning and autoencoding.</li>
+          <li><a href="https://github.com/Eric-YHS/GraphEncoder">GraphEncoder</a>: Geometry-aware 3D molecular encoders and 3D diffusion.</li>
+          <li><a href="https://github.com/Eric-YHS/RARB_plus">RARB_plus</a>: Retrieval-augmented graph generation for retrosynthesis.</li>
+          <li><a href="https://github.com/Eric-YHS/RS-MLLM">RS-MLLM</a>: Remote-sensing multimodal LLM with Multi-LoRA routing.</li>
+          <li><a href="https://github.com/Eric-YHS/ClawFlow">ClawFlow</a>: Lightweight Agent Runtime / AgentOS Kernel.</li>
+          <li><a href="https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program">Postgraduate Exam Platform</a>: Web and WeChat Mini Program exam-prep LMS.</li>
+          <li><a href="https://github.com/Eric-YHS/BigQuant">BigQuant</a>: CSI 300 15-minute quantitative factor research.</li>
+          <li><a href="https://github.com/Eric-YHS/IMC">IMC</a>: IMC 2026 C++/CUDA 3D mesh simplification solver.</li>
         </ul>
       </div>
     </noscript>
@@ -646,25 +623,22 @@
       (function () {
         var I18N = {
           en: {
-            eyebrow: "CS @ Sun Yat-sen University · Guangzhou, China",
-            bio: "Researching AI for Science (molecular graph generation & representation learning), building LLM agents & multimodal systems, and shipping full-stack products and high-performance C++/CUDA solvers.",
-            btn_github: "GitHub Profile",
-            btn_repos: "All Repositories",
-            btn_demo: "Live Demo · Exam Platform",
-            btn_email: "Email Me",
-            stat_repos: "Public Repositories",
-            stat_tracks: "AI4S · Agents · Full-Stack · Systems · Comp",
-            stat_quant: "BigQuant CSI 300 Factor Team Peak",
-            stat_imc: "IMC 2026 C++/CUDA Mesh Simplification",
-            featured_title: "Featured Flagships",
-            featured_sub: "Six representative projects across research depth, AI engineering, full-stack delivery, and competitive optimization.",
-            all_title: "Project Directory by Track",
-            all_sub: "Filter by domain or search by keyword, language, or framework to find the exact work you need.",
-            empty: "No matching projects found. Try another keyword or switch track.",
-            footer_note: "Single-file, zero-dependency static portfolio · Light & Dark ready",
-            search_ph: "Search projects, tech stack...",
-            view_repo: "Code →",
-            view_demo: "Demo ↗",
+            eyebrow: "CS @ Sun Yat-sen University · Guangzhou",
+            bio: "I work on molecular graph generation and representation learning, LLM agents, and web or backend systems.",
+            btn_github: "GitHub",
+            btn_repos: "Repositories",
+            btn_demo: "Exam Platform Demo",
+            btn_email: "Email",
+            stat_repos: "Public repos",
+            stat_tracks: "AI4S · Agents · Web · Systems · Comp",
+            stat_quant: "BigQuant CSI 300 team peak",
+            stat_imc: "IMC 2026 mesh simplification",
+            featured_title: "Selected Projects",
+            all_title: "All Projects",
+            empty: "No matching repositories.",
+            search_ph: "Filter by name or stack...",
+            view_repo: "Code",
+            view_demo: "Demo",
             theme_btn: "Theme",
             lang_btn: "中文",
             tracks: {
@@ -678,34 +652,31 @@
             }
           },
           zh: {
-            eyebrow: "中山大学计算机（SYSU）· 中国广州",
-            bio: "专注 AI for Science（分子图生成与表征学习）、大模型智能体与多模态系统研发，同时具备全栈产品交付与 C++/CUDA 高性能算法实战经验。",
+            eyebrow: "中山大学计算机 · 广州",
+            bio: "主要做分子图生成与表征学习、大模型和 Agent 应用，也写全栈、后端网关和算法竞赛代码。",
             btn_github: "GitHub 主页",
             btn_repos: "全部仓库",
-            btn_demo: "在线演示 · 研途总控台",
-            btn_email: "联系邮箱",
-            stat_repos: "个公开项目仓库",
-            stat_tracks: "科研 · 智能体 · 全栈 · 系统 · 竞赛五大方向",
-            stat_quant: "智量未来量化因子赛团队峰值排名",
-            stat_imc: "IMC 2026 C++/CUDA 网格简化排名",
-            featured_title: "精选代表作",
-            featured_sub: "覆盖科研深度、多模态/智能体工程、全栈落地与算法竞赛的 6 个核心项目。",
-            all_title: "分赛道项目总览",
-            all_sub: "按方向一键筛选，或输入技术栈/关键词快速定位你感兴趣的项目。",
-            empty: "没有匹配的项目，请换个关键词或切换分类试试。",
-            footer_note: "单文件零依赖静态作品集 · 自动适配浅色与深色模式",
-            search_ph: "搜索项目名、中文描述、技术栈...",
-            view_repo: "源码 →",
-            view_demo: "演示 ↗",
-            theme_btn: "切换主题",
+            btn_demo: "研途总控台演示",
+            btn_email: "邮箱",
+            stat_repos: "个公开仓库",
+            stat_tracks: "分子图 · Agent · 全栈 · 系统 · 竞赛",
+            stat_quant: "智量未来量化赛公榜团队峰值",
+            stat_imc: "IMC 2026 网格简化排名",
+            featured_title: "代表项目",
+            all_title: "全部项目",
+            empty: "没有匹配的仓库。",
+            search_ph: "搜项目名或技术栈...",
+            view_repo: "源码",
+            view_demo: "演示",
+            theme_btn: "深浅切换",
             lang_btn: "English",
             tracks: {
               all: "全部",
               ai4s: "AI4S / 分子图",
               llm: "大模型 / Agent",
               fullstack: "全栈与交互",
-              systems: "系统与工业 ML",
-              comp: "硬核竞赛",
+              systems: "系统与建模",
+              comp: "竞赛",
               notes: "笔记与站点"
             }
           }
@@ -718,56 +689,55 @@
             title: { en: "MolMSAE", zh: "MolMSAE · 分子图多尺度自编码器" },
             track: "ai4s",
             featured: true,
-            badge: { en: "Research", zh: "核心科研", cls: "violet" },
+            badge: { en: "AI4S", zh: "分子图", cls: "violet" },
             desc: {
-              en: "Multi-scale latent representation learning and autoencoding for molecular graphs with chemically structured latent roles.",
-              zh: "面向分子图的多尺度表征学习与自编码器，将片段清单、片段拓扑与片段内结构解耦到专用隐变量，含完整测试与 CI。"
+              en: "Multi-scale molecular graph autoencoder assigning dedicated latent variables to fragment inventory, fragment topology, and attachments.",
+              zh: "分子图多尺度自编码器，将片段清单、片段拓扑与片段内结构拆分到不同隐变量，附测试与 CI。"
             },
-            tags: ["Python", "PyTorch", "Graph Autoencoder", "AI4S"]
+            tags: ["Python", "PyTorch", "Graph Autoencoder"]
           },
           {
             repo: "RARB_plus",
-            title: { en: "RARB_plus", zh: "RARB_plus · 检索增强逆合成生成" },
+            title: { en: "RARB_plus", zh: "RARB_plus · 检索增强逆合成" },
             track: "ai4s",
             featured: true,
-            badge: { en: "AI4S", zh: "逆合成研究", cls: "violet" },
+            badge: { en: "Retrosynthesis", zh: "逆合成", cls: "violet" },
             desc: {
-              en: "Retrieval-augmented retrosynthesis graph generation featuring multi-center weighted fingerprint retrieval, condition injection, and learned reranking.",
-              zh: "检索增强的逆合成图生成框架，集成 BRICS 多中心加权指纹检索、检索条件注入、多任务学习与候选重排。"
+              en: "Retrieval-augmented retrosynthesis graph generation using weighted BRICS fingerprint retrieval, condition injection, and learned reranking.",
+              zh: "基于 RetroBridge 扩展的检索增强逆合成生成，加入 BRICS 加权指纹检索、条件注入、多任务训练与候选重排。"
             },
-            tags: ["Python", "Diffusion", "Graph Transformer", "RAG"]
+            tags: ["Python", "Diffusion", "Graph Transformer"]
           },
           {
             repo: "GraphEncoder",
             title: { en: "GraphEncoder", zh: "GraphEncoder · 3D 分子编码与扩散" },
             track: "ai4s",
             featured: false,
-            badge: { en: "3D Mol", zh: "3D 分子", cls: "violet" },
             desc: {
-              en: "Shape-aware 3D molecular encoders (CLS-Graphormer with PEARL bias & EGNN) for representation probing and 3D coordinate diffusion.",
-              zh: "几何感知 3D 分子图编码器（Graphormer/PEARL/EGNN），用于下游性质表征探测与 3D 分子/蛋白口袋扩散生成。"
+              en: "Geometry-aware 3D molecular encoders (CLS-Graphormer with PEARL attention bias and EGNN) for probing and 3D coordinate diffusion.",
+              zh: "几何感知 3D 分子图编码器（Graphormer、PEARL、EGNN），用于性质表征探测与 3D 分子/蛋白口袋扩散生成。"
             },
             tags: ["Python", "PyTorch", "Graphormer", "EGNN"]
           },
           {
             repo: "RGR",
-            title: { en: "RGR", zh: "RGR · 表征对齐逆合成图生成" },
+            title: { en: "RGR", zh: "RGR · 表征对齐逆合成" },
             track: "ai4s",
             featured: false,
             desc: {
-              en: "Retrosynthesis graph generation built on Markov-bridge diffusion with offline teacher representation alignment heads.",
-              zh: "基于马尔可夫桥扩散框架的逆合成图生成，引入离线教师表征对齐与余弦相似度调度分支。"
+              en: "Retrosynthesis graph generation on Markov-bridge diffusion with offline teacher representation alignment heads.",
+              zh: "在马尔可夫桥扩散框架上增加离线教师表征对齐分支，用余弦相似度调度约束中间层特征。"
             },
-            tags: ["Python", "PyTorch", "Markov Bridge", "Alignment"]
+            tags: ["Python", "PyTorch", "Markov Bridge"]
           },
           {
             repo: "Representation-Guided-Discrete-Molecular-Graph-Retrosynthesis",
-            title: { en: "GRG Retrosynthesis", zh: "GRG · 表征引导离散分子图逆合成" },
+            title: { en: "GRG Retrosynthesis", zh: "GRG · 离散分子图逆合成" },
             track: "ai4s",
             featured: false,
             desc: {
-              en: "Single-step retrosynthesis modeling discrete reactant graphs guided by pretrained teacher encoders such as Uni-RXN.",
-              zh: "利用 Uni-RXN 等预训练教师编码器进行表征引导的离散分子图单步逆合成生成与轨迹分析。"
+              en: "Single-step discrete reactant graph generation guided by pretrained teacher encoders such as Uni-RXN.",
+              zh: "用 Uni-RXN 等预训练教师编码器引导离散反应物图生成的单步逆合成代码与采样分析脚本。"
             },
             tags: ["Python", "PyTorch", "RDKit", "Uni-RXN"]
           },
@@ -778,100 +748,100 @@
             featured: false,
             desc: {
               en: "Retrosynthesis as continuous-to-discrete diffusion in a latent graph space via Markov Bridge modeling.",
-              zh: "基于隐空间马尔可夫桥扩散模型的单步逆合成生成代码库。"
+              zh: "基于隐空间马尔可夫桥扩散模型的单步逆合成生成代码。"
             },
-            tags: ["Python", "PyTorch", "Graph Transformer", "Diffusion"]
+            tags: ["Python", "PyTorch", "Diffusion"]
           },
 
           // Track: llm
           {
             repo: "RS-MLLM",
-            title: { en: "RS-MLLM", zh: "RS-MLLM · 遥感多模态大模型系统" },
+            title: { en: "RS-MLLM", zh: "RS-MLLM · 遥感多模态大模型" },
             track: "llm",
             featured: true,
             badge: { en: "★ 3 · MLLM", zh: "★ 3 · 多模态", cls: "blue" },
             desc: {
-              en: "Remote-sensing 4B multimodal LLM analysis system with Multi-LoRA dynamic adapter selection and Yaogan-Chat QA backend.",
-              zh: "基于 4B 多模态大模型的遥感影像智能分析系统，内置 Multi-LoRA 动态路由与 Yaogan-Chat 问答后端，含动态演示。"
+              en: "Remote-sensing 4B multimodal LLM with Multi-LoRA dynamic adapter selection and the Yaogan-Chat QA backend.",
+              zh: "基于 4B 多模态大模型的遥感影像分析系统，按问题类型自动切换 LoRA 权重并配套 Yaogan-Chat 问答后端。"
             },
             tags: ["Python", "Multimodal LLM", "Multi-LoRA", "Docker"]
           },
           {
             repo: "ClawFlow",
-            title: { en: "ClawFlow", zh: "ClawFlow · 轻量级 AgentOS 内核" },
+            title: { en: "ClawFlow", zh: "ClawFlow · 智能体运行时内核" },
             track: "llm",
             featured: true,
-            badge: { en: "Agent Runtime", zh: "智能体内核", cls: "blue" },
+            badge: { en: "Agent Runtime", zh: "Agent 内核", cls: "blue" },
             desc: {
-              en: "Lightweight Agent Runtime / AgentOS Kernel providing workflow orchestration, checkpoint/resume, tool sandbox, governance, memory & observability.",
-              zh: "下一代个人智能体运行时内核，提供工作流编排、断点续跑、工具沙箱、权限治理、记忆层、回放观测与多智能体协作。"
+              en: "Lightweight Agent Runtime / AgentOS kernel with workflow orchestration, checkpoint/resume, tool sandbox, governance, and trace replay.",
+              zh: "轻量级个人智能体运行时内核，提供工作流编排、断点续跑、工具沙箱、权限控制、记忆层与调用回放。"
             },
             tags: ["Python", "AgentOS", "Orchestration", "Docker"]
           },
           {
             repo: "ZhiYun-Box",
-            title: { en: "ZhiYun-Box", zh: "智云盒 · 持续跟踪与取证 Agent" },
+            title: { en: "ZhiYun-Box", zh: "智云盒 · 项目跟踪与取证 Agent" },
             track: "llm",
             featured: false,
             desc: {
-              en: "Autonomous project-tracking agent built on QwenPaw, ReMe BM25 memory, and APScheduler to verify announcements with source provenance.",
-              zh: "基于 QwenPaw、ReMe 本地 BM25 记忆与 APScheduler 的持续项目跟踪智能体，自动核对公告原文并按条件触发提醒。"
+              en: "Scheduled project-tracking agent built on QwenPaw, ReMe BM25 memory, and APScheduler that checks announcements and cites original sources.",
+              zh: "基于 QwenPaw、ReMe 本地 BM25 记忆和 APScheduler 的项目跟踪 Agent，定时核对公告原文并在触发条件时提醒。"
             },
             tags: ["Python", "AI Agent", "BM25", "SQLite"]
           },
           {
             repo: "MeetingSTT",
-            title: { en: "MeetingSTT", zh: "会议记录助手 · 语音转写与多 Agent 纪要" },
+            title: { en: "MeetingSTT", zh: "会议记录助手 · 语音转写与纪要" },
             track: "llm",
             featured: false,
             desc: {
-              en: "Desktop meeting assistant with automatic multi-ASR fallback (Tencent / DashScope / local faster-whisper) and a multi-agent minutes pipeline.",
-              zh: "本地桌面会议记录工具，支持多云+本地 Whisper 自动降级转写，以及清洗、纲要、待办、纪要的多 Agent 流水线。"
+              en: "Desktop meeting tool with automatic ASR fallback (Tencent, DashScope, local faster-whisper) and a multi-agent minutes pipeline.",
+              zh: "本地桌面会议记录工具，支持腾讯云、DashScope 和本地 faster-whisper 自动降级转写，再经多 Agent 生成纲要、待办与纪要。"
             },
-            tags: ["Python", "Faster-Whisper", "Multi-Agent", "ASR"]
+            tags: ["Python", "Faster-Whisper", "Multi-Agent"]
           },
           {
             repo: "MeetingSTT-models",
-            title: { en: "MeetingSTT-models", zh: "MeetingSTT-models · 本地 ASR 模型清单" },
+            title: { en: "MeetingSTT-models", zh: "MeetingSTT-models · ASR 模型清单" },
             track: "llm",
             featured: false,
             desc: {
-              en: "Published Whisper model release manifests, checksum verification tooling, and downloadable assets for MeetingSTT.",
-              zh: "为 MeetingSTT 客户端提供本地 Whisper 模型权重分发清单、校验与 GitHub Releases 资产管理。"
+              en: "Whisper model release manifests, checksum scripts, and GitHub Releases assets for MeetingSTT local ASR downloads.",
+              zh: "MeetingSTT 客户端使用的本地 Whisper 模型发布清单、校验脚本与 GitHub Releases 权重管理。"
             },
-            tags: ["Python", "Whisper", "Manifest", "Releases"]
+            tags: ["Python", "Whisper", "Manifest"]
           },
           {
             repo: "CWZX",
-            title: { en: "CWZX · Financial Intelligence", zh: "财闻智析 · 智能金融决策 RAG 平台" },
+            title: { en: "CWZX · Financial Intelligence", zh: "财闻智析 · 股票行情与 RAG 平台" },
             track: "llm",
             featured: false,
             badge: { en: "FinTech RAG", zh: "金融 RAG", cls: "blue" },
             desc: {
-              en: "Smart financial intelligence platform integrating real-time stock APIs, news sentiment analysis, multi-LLM advisory, RAG & ElasticSearch.",
-              zh: "集实时股票行情、新闻情绪分析、多模型金融投顾助手、RAG 知识库与 ElasticSearch 全文检索于一体的金融决策平台。"
+              en: "Financial info app combining live stock quotes, news sentiment analysis, multi-LLM chat, RAG, and ElasticSearch.",
+              zh: "整合多源实时股票行情、新闻情绪分析、多模型问答、RAG 知识库与 ElasticSearch 检索的金融信息平台。"
             },
             tags: ["Python", "FastAPI", "RAG", "ElasticSearch"]
           },
           {
             repo: "BiasBench",
-            title: { en: "BiasBench", zh: "BiasBench · 大模型偏见评测榜单" },
+            title: { en: "BiasBench", zh: "BiasBench · 大模型偏见评测榜" },
             track: "llm",
             featured: false,
             desc: {
-              en: "Next.js App Router leaderboard prototype for evaluating multi-dimensional answer bias across large language models.",
-              zh: "基于 Next.js App Router 的大模型回答偏见多维评测榜单原型，支持总榜、分维度榜与模型详情页。"
+              en: "Next.js App Router leaderboard prototype for comparing answer bias across large language models by dimension.",
+              zh: "Next.js App Router 实现的大模型回答偏见榜单原型，含总榜、分维度榜与模型详情页。"
             },
-            tags: ["TypeScript", "Next.js", "LLM Eval", "Leaderboard"]
+            tags: ["TypeScript", "Next.js", "LLM Eval"]
           },
           {
             repo: "science-pop",
-            title: { en: "science-pop", zh: "science-pop · 学术论文自动科普后端" },
+            title: { en: "science-pop", zh: "science-pop · 论文科普转写后端" },
             track: "llm",
             featured: false,
             desc: {
-              en: "Async FastAPI backend crawling arXiv/PubMed papers and running LLM rewriting & illustration workflows with PostgreSQL + Alembic.",
-              zh: "定时抓取 arXiv/PubMed 论文并调用 LLM 工作流自动生成科普图文资产的异步 FastAPI 后端服务。"
+              en: "Async FastAPI service that crawls arXiv and PubMed papers and runs LLM rewriting and illustration workflows on PostgreSQL.",
+              zh: "定时抓取 arXiv 与 PubMed 论文，并通过 LLM 工作流生成科普文章与配图的异步 FastAPI 后端。"
             },
             tags: ["Python", "FastAPI", "PostgreSQL", "Alembic"]
           },
@@ -879,37 +849,37 @@
           // Track: fullstack
           {
             repo: "Postgraduate-Entrance-Exam-Mini-Program",
-            title: { en: "Postgraduate Exam Platform", zh: "研途总控台 · 考研全栈学习平台" },
+            title: { en: "Postgraduate Exam Platform", zh: "研途总控台 · 考研辅导平台" },
             track: "fullstack",
             featured: true,
             badge: { en: "Live Demo · 94 Commits", zh: "在线演示 · 94 Commits", cls: "green" },
             demo: "http://xiaoeduhub.online",
             desc: {
-              en: "Full-stack exam-prep LMS spanning Web & WeChat Mini Program with 3 roles, WebRTC live Q&A, courses, question bank, forum & AI tutor.",
-              zh: "围绕考研规划打造的 Web + 原生微信小程序全栈教学平台，涵盖三角色管理、WebRTC 直播答疑、录播题库、论坛与 AI 辅导。"
+              en: "Exam-prep LMS across Web and WeChat Mini Program with three roles, WebRTC live Q&A, recorded courses, question bank, and AI tutor.",
+              zh: "包含 Web 端与原生微信小程序的考研学习管理系统，支持三角色管理、WebRTC 直播答疑、录播课、题库、论坛与 AI 辅导。"
             },
-            tags: ["Express 5", "WebRTC", "WeChat MiniProgram", "SQLite"]
+            tags: ["Express 5", "WebRTC", "MiniProgram", "SQLite"]
           },
           {
             repo: "unsigned-verdict",
-            title: { en: "The Unsigned Verdict", zh: "未签的判决 · 零依赖 AI 推理游戏" },
+            title: { en: "The Unsigned Verdict", zh: "未签的判决 · AI 叙事推理游戏" },
             track: "fullstack",
             featured: false,
             badge: { en: "Zero-Dep", zh: "零依赖", cls: "green" },
             desc: {
-              en: "Zero-dependency Gothic AI narrative mystery game built with vanilla Web, Node.js, SQLite, rule engine, and LLM-driven adversarial NPCs.",
-              zh: "原生 Web + Node.js + SQLite 零生产依赖实现的哥特风 AI 叙事推理游戏，内置四天三晚规则引擎与多结局对峙机制。"
+              en: "Zero-dependency Gothic AI narrative mystery game in vanilla Web, Node.js, and SQLite with a rule engine and adversarial LLM NPCs.",
+              zh: "原生 Web、Node.js 与 SQLite 零生产依赖实现的哥特风 AI 叙事推理游戏，带规则引擎与多结局对峙机制。"
             },
-            tags: ["Node.js", "SQLite", "Vanilla JS", "AI Game"]
+            tags: ["Node.js", "SQLite", "Vanilla JS", "LLM"]
           },
           {
             repo: "RGL",
-            title: { en: "RGL · 3D Traffic Experiment", zh: "RGL · 红绿灯行为 3D 交互实验" },
+            title: { en: "RGL · 3D Traffic Experiment", zh: "RGL · 红绿灯 3D 行为实验站" },
             track: "fullstack",
             featured: false,
             desc: {
-              en: "Interactive 3D urban pedestrian traffic-light behavioral experiment site built with Three.js, Vite, TypeScript, PBR assets & XLSX export.",
-              zh: "基于 Three.js + Vite + TypeScript 的城市场景行人过街信号实验平台，支持实验事件记录与 Excel 导出。"
+              en: "Browser 3D urban pedestrian traffic-light experiment built with Three.js, Vite, and TypeScript with XLSX data export.",
+              zh: "Three.js + Vite + TypeScript 做的城市场景行人过街信号实验站，记录被试按键判断并导出 Excel。"
             },
             tags: ["TypeScript", "Three.js", "WebGL", "Vite"]
           },
@@ -920,8 +890,8 @@
             featured: false,
             badge: { en: "★ 2", zh: "★ 2", cls: "green" },
             desc: {
-              en: "Multi-role community group-buying monorepo with React 19 + Vite client, Express 5 + PostgreSQL core API, and parallel Spring Boot service.",
-              zh: "支持客户下单、团长分单、管理员运营的三角色社区生鲜团购系统，涵盖 React 19、Express 5、PostgreSQL 存储过程与 Spring Boot。"
+              en: "Coursework monorepo for community group buying with a React 19 client, Express 5 + PostgreSQL API, and parallel Spring Boot service.",
+              zh: "软件工程课程项目：支持客户、团长、管理员三种角色，含 React 19 前端、Express 5 + PostgreSQL 主服务与 Spring Boot 骨架。"
             },
             tags: ["React 19", "Express 5", "PostgreSQL", "Spring Boot"]
           },
@@ -929,82 +899,82 @@
           // Track: systems
           {
             repo: "Gateway",
-            title: { en: "GatewayDemo.Legacy", zh: "Gateway · 企业内网 IIS 设备授权网关" },
+            title: { en: "GatewayDemo.Legacy", zh: "Gateway · 内网 IIS 授权网关" },
             track: "systems",
             featured: false,
             desc: {
-              en: "Enterprise IIS reverse proxy & device-authorization gateway (.NET Framework 4.7.2 + SQLite) protecting legacy ERP/SPA apps with WebSocket support.",
-              zh: "面向企业内网老系统（ERP/SPA）的 IIS 反向代理与多端设备授权网关，支持主机/路径归属、审批后台与 WebSocket 透传。"
+              en: "IIS reverse proxy and device-authorization gateway (.NET Framework 4.7.2 + SQLite) for legacy ERP/SPA intranets with WebSocket proxying.",
+              zh: "运行在 IIS 上的企业老系统反向代理与设备授权网关，支持多端设备审批、路径归属与 WebSocket 转发。"
             },
-            tags: ["C#", ".NET 4.7.2", "IIS", "Reverse Proxy"]
+            tags: ["C#", ".NET 4.7.2", "IIS", "SQLite"]
           },
           {
             repo: "Valid_Page",
-            title: { en: "Unified Auth Gateway (YARP)", zh: "Valid_Page · 现代版 YARP 认证网关" },
+            title: { en: "Unified Auth Gateway (YARP)", zh: "Valid_Page · YARP 统一认证网关" },
             track: "systems",
             featured: false,
             desc: {
-              en: "Modern ASP.NET Core + YARP reverse-proxy gateway featuring server-issued browser credentials, HMAC-SHA256 anti-replay APP signing & Docker.",
-              zh: "基于 ASP.NET Core + YARP + EF Core 的现代统一认证网关，支持设备凭据签发、HMAC-SHA256 防重放与容器化隔离部署。"
+              en: "ASP.NET Core + YARP reverse-proxy gateway with server-issued browser credentials, HMAC-SHA256 anti-replay signing, and Docker.",
+              zh: "基于 ASP.NET Core、YARP 和 EF Core 的统一认证网关，支持浏览器设备凭据、HMAC-SHA256 防重放签名与 Docker 编排。"
             },
             tags: ["C#", "ASP.NET Core", "YARP", "Docker"]
           },
           {
             repo: "waste-incineration",
-            title: { en: "Steam Flow Forecasting", zh: "工业垃圾焚烧主蒸汽流量 TCN 预测" },
+            title: { en: "Steam Flow Forecasting", zh: "垃圾焚烧主蒸汽流量 TCN 预测" },
             track: "systems",
             featured: false,
             desc: {
-              en: "Multi-horizon (1/2/3/5 min) lightweight multi-output TCN forecasting for industrial waste-incineration steam flow (~1.72 ms CPU inference).",
-              zh: "面向工业焚烧炉 12 测点时序数据的多预测期（1–5 分钟）轻量 TCN 流量预测模型，双线程 CPU 推理仅 1.72 ms。"
+              en: "Multi-horizon (1, 2, 3, 5 min) multi-output TCN for industrial steam flow forecasting using 12 sensor channels (1.72 ms CPU inference).",
+              zh: "用 12 测点时序数据预测未来 1 至 5 分钟主蒸汽流量的多输出轻量 TCN 原型，两线程 CPU 推理约 1.72 ms。"
             },
             tags: ["Python", "PyTorch", "TCN", "Time Series"]
           },
           {
             repo: "Action-Recognition",
-            title: { en: "Action-Recognition", zh: "健身动作识别原型（姿态 + IMU）" },
+            title: { en: "Action-Recognition", zh: "健身动作识别（姿态 + IMU）" },
             track: "systems",
             featured: false,
             desc: {
-              en: "Indoor fitness action recognition prototype using MediaPipe 17-keypoint 3D pose normalization, smoothing & template matching plus IMU references.",
-              zh: "基于 MediaPipe 3D 关键点坐标归一化、平滑与模板匹配的室内健身动作检测原型，附带手机六轴传感器参考实现。"
+              en: "Fitness action detection prototype using MediaPipe 17-keypoint 3D pose normalization and template matching, plus IMU sensor references.",
+              zh: "基于 MediaPipe 3D 骨架归一化、平滑与模板匹配的室内健身动作检测原型，并收录六轴传感器参考实现。"
             },
-            tags: ["Python", "MediaPipe", "Pose Estimation", "CV"]
+            tags: ["Python", "MediaPipe", "Pose Estimation"]
           },
 
           // Track: comp
           {
             repo: "BigQuant",
-            title: { en: "BigQuant · Quant Factor Research", zh: "智量未来 · 沪深 300 量化因子研究" },
+            title: { en: "BigQuant · Quant Factors", zh: "智量未来 · 沪深 300 量化因子" },
             track: "comp",
             featured: true,
-            badge: { en: "0.898 · #1 Peak", zh: "公榜 0.898 · 团队第 1", cls: "amber" },
+            badge: { en: "0.898 · #1 Peak", zh: "0.898 · 团队峰值第 1", cls: "amber" },
             desc: {
-              en: "CSI 300 15-minute alpha factor research & tree/ranking ML pipeline for the GIFP BigQuant competition (180 commits, 0.898 public score).",
-              zh: "GIFP BigQuant 量化赛 15 分钟级因子挖掘与机器学习建模流水线（180 commits），正式公榜综合分 0.898，团队一度排名第 1。"
+              en: "CSI 300 15-minute alpha factor research and ML experiments for the GIFP BigQuant competition (180 commits, 0.898 public score).",
+              zh: "GIFP BigQuant 量化赛 15 分钟级因子构建与机器学习实验记录（180 commits），正式公榜综合分 0.898，团队一度排名第 1。"
             },
-            tags: ["Python", "Jupyter", "Quant Finance", "Alpha Factors"]
+            tags: ["Python", "Jupyter", "Quant", "Alpha Factors"]
           },
           {
             repo: "IMC",
-            title: { en: "IMC 2026 · Mesh Simplification", zh: "IMC 2026 · 高性能 3D 网格简化" },
+            title: { en: "IMC 2026 · Mesh Simplification", zh: "IMC 2026 · 3D 网格简化" },
             track: "comp",
             featured: false,
             badge: { en: "Kattis 76.14 · Rank 21", zh: "Kattis 76.14 · 第 21 名", cls: "amber" },
             desc: {
-              en: "High-performance C++/CUDA 3D triangle mesh simplification solver (QEM & perceptual/geometric constraints) for IMC 2026 Problem B.",
-              zh: "IMC 2026 Problem B 高性能 C++/CUDA 三角网格简化求解器，围绕 QEM 与几何感知约束持续迭代至 Kattis 76.14 分（第 21 名）。"
+              en: "C++/CUDA 3D triangle mesh simplification solver (QEM and perceptual constraints) for IMC 2026 Problem B.",
+              zh: "IMC 2026 Problem B 的 C++/CUDA 三角网格简化求解器，基于 QEM 与感知几何约束迭代至 Kattis 76.14 分（第 21 名）。"
             },
             tags: ["C++", "CUDA", "Geometry", "QEM"]
           },
           {
             repo: "Quantum-Computing",
-            title: { en: "Noise-Adaptive Quantum Compiler", zh: "噪声自适应 NISQ 量子编译器" },
+            title: { en: "Noise-Adaptive Quantum Compiler", zh: "噪声自适应量子线路编译器" },
             track: "comp",
             featured: false,
             desc: {
-              en: "Noise-adaptive NISQ quantum circuit compiler optimizing mapping & fidelity across Cirq noisy sampling and Stim Clifford tracks.",
-              zh: "面向 NISQ 噪声后端的量子线路编译映射挑战赛方案，兼顾 Cirq 通用线路与 Stim Clifford 压力测试双赛道。"
+              en: "Noise-adaptive NISQ quantum circuit compiler optimizing mapping and fidelity across Cirq noisy sampling and Stim Clifford tracks.",
+              zh: "面向 NISQ 噪声后端的量子线路编译映射赛题代码，覆盖 Cirq 通用采样与 Stim Clifford 压力测试双赛道。"
             },
             tags: ["Python", "Cirq", "Stim", "Quantum"]
           },
@@ -1014,8 +984,8 @@
             track: "comp",
             featured: false,
             desc: {
-              en: "Deep reinforcement learning agents (PPO & custom DRL with 16-action move+flash space) built on Tencent KaiwuDRL.",
-              zh: "基于腾讯开悟 KaiwuDRL 框架的「峡谷追猎」赛题智能体，覆盖特征工程、16 维移动+闪现动作空间与 PPO/自定义算法。"
+              en: "PPO and custom DRL agents (16-action move + flash space) built on Tencent KaiwuDRL for the Canyon Hunt track.",
+              zh: "基于腾讯开悟 KaiwuDRL 框架写的「峡谷追猎」强化学习智能体，含特征预处理、16 维移动+闪现动作空间与 PPO/自定义算法。"
             },
             tags: ["Python", "KaiwuDRL", "PPO", "RL"]
           },
@@ -1025,21 +995,21 @@
             track: "comp",
             featured: false,
             desc: {
-              en: "2026 Database & AMD Competition fork of OceanBase SeekDB, an AI-native search database unifying vector, text & structured data.",
-              zh: "2026 数据库大赛 / AMD 竞赛 OceanBase SeekDB 开发分支，聚焦 AI 原生向量与混合检索引擎。"
+              en: "2026 Database and AMD Competition fork of OceanBase SeekDB, an AI-native search database for vector, text, and structured data.",
+              zh: "2026 数据库大赛 / AMD 竞赛 OceanBase SeekDB 分支。"
             },
-            tags: ["C++", "Database", "SeekDB", "Competition"]
+            tags: ["C++", "Database", "SeekDB"]
           },
 
           // Track: notes
           {
             repo: "Eric-YHS.github.io",
-            title: { en: "Eric-YHS.github.io", zh: "个人作品集站点源码" },
+            title: { en: "Eric-YHS.github.io", zh: "个人项目主页源码" },
             track: "notes",
             featured: false,
             desc: {
-              en: "Single-file, zero-dependency bilingual personal portfolio site with instant track filters, search, and light/dark theme.",
-              zh: "当前访问的单文件零依赖双语作品集网站源码，支持赛道筛选、即时搜索与浅色/深色主题切换。"
+              en: "Source of this static bilingual project index hosted on GitHub Pages.",
+              zh: "本页面的 GitHub Pages 静态源码，单文件无构建依赖。"
             },
             tags: ["HTML", "CSS", "GitHub Pages"]
           },
@@ -1049,21 +1019,21 @@
             track: "notes",
             featured: false,
             desc: {
-              en: "Structured course study notes and exam checklists covering parallel hardware, Flynn taxonomy, SIMD/MIMD, cache coherence & algorithms.",
-              zh: "《并行程序设计与算法》结构化复习笔记与考点清单，涵盖并行体系结构、Cache 一致性与并行算法。"
+              en: "Course notes and exam checklists covering parallel hardware, Flynn taxonomy, SIMD/MIMD, cache coherence, and parallel algorithms.",
+              zh: "《并行程序设计与算法》课程复习笔记与考点清单，按课件逐页整理。"
             },
-            tags: ["Markdown", "Parallel Computing", "Notes"]
+            tags: ["Markdown", "Parallel Computing"]
           },
           {
             repo: "Linear-Algebra",
-            title: { en: "Linear Algebra Notes", zh: "线性代数 LaTeX 复习笔记" },
+            title: { en: "Linear Algebra Notes", zh: "线性代数复习笔记" },
             track: "notes",
             featured: false,
             desc: {
-              en: "Structured Markdown & LaTeX notes on determinants, matrices, vector spaces, linear systems, eigenvalues & quadratic forms.",
-              zh: "按章节整理的线性代数 Markdown + LaTeX 推导笔记，覆盖行列式、矩阵、向量组、特征值与二次型。"
+              en: "Markdown and LaTeX notes on determinants, matrices, vector spaces, linear systems, eigenvalues, and quadratic forms.",
+              zh: "线性代数 Markdown + LaTeX 复习笔记，按行列式、矩阵、向量、方程组、特征值与二次型分章整理。"
             },
-            tags: ["Markdown", "LaTeX", "Math"]
+            tags: ["Markdown", "LaTeX"]
           },
           {
             repo: "Data-Structure",
@@ -1071,10 +1041,10 @@
             track: "notes",
             featured: false,
             desc: {
-              en: "Structured Markdown notes covering linear lists, stacks/queues, strings, trees, graphs, searching & sorting algorithms.",
-              zh: "覆盖线性表、栈队列、串、树与二叉树、图、查找与排序的数据结构结构化笔记。"
+              en: "Markdown notes covering linear lists, stacks, queues, strings, trees, graphs, searching, and sorting.",
+              zh: "数据结构复习笔记，覆盖线性表、栈队列、串、树与二叉树、图、查找与排序。"
             },
-            tags: ["Markdown", "Algorithms", "Notes"]
+            tags: ["Markdown", "Algorithms"]
           }
         ];
 
