@@ -3,178 +3,1234 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Eric-YHS — ericyhs.me</title>
+    <title>Jiahai Huang (Eric-YHS) — Portfolio &amp; Projects</title>
     <meta
       name="description"
-      content="Personal site of Eric-YHS: machine learning research, molecular generation, agents and web tooling."
+      content="Jiahai Huang (Eric-YHS), CS @ Sun Yat-sen University: AI for Science (Molecular Graph Generation), LLM Agents, Full-Stack Systems, and Competitions."
     />
     <style>
       :root {
         color-scheme: light dark;
-        --bg: #ffffff;
-        --fg: #16181d;
-        --muted: #5c6470;
-        --card: #f6f7f9;
-        --line: #e3e6ea;
-        --accent: #2f6feb;
+        --bg: #f8fafc;
+        --bg-elev: #ffffff;
+        --bg-subtle: #f1f5f9;
+        --fg: #0f172a;
+        --fg-soft: #334155;
+        --muted: #64748b;
+        --line: #e2e8f0;
+        --line-strong: #cbd5e1;
+        --accent: #2563eb;
+        --accent-soft: rgba(37, 99, 235, 0.1);
+        --accent-fg: #1d4ed8;
+        --emerald: #059669;
+        --emerald-soft: rgba(5, 150, 105, 0.1);
+        --amber: #d97706;
+        --amber-soft: rgba(217, 119, 6, 0.12);
+        --violet: #7c3aed;
+        --violet-soft: rgba(124, 58, 237, 0.1);
+        --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.05);
+        --shadow-hover: 0 4px 12px rgba(15, 23, 42, 0.08), 0 14px 32px rgba(37, 99, 235, 0.1);
+        --radius: 14px;
       }
+
       @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #0f1115;
-          --fg: #eaeef2;
-          --muted: #9aa4b0;
-          --card: #171a20;
-          --line: #262b33;
-          --accent: #6ea8fe;
+        :root:not([data-theme="light"]) {
+          --bg: #0b0f17;
+          --bg-elev: #111827;
+          --bg-subtle: #182234;
+          --fg: #f1f5f9;
+          --fg-soft: #cbd5e1;
+          --muted: #94a3b8;
+          --line: #1f2937;
+          --line-strong: #334155;
+          --accent: #60a5fa;
+          --accent-soft: rgba(96, 165, 250, 0.14);
+          --accent-fg: #93c5fd;
+          --emerald: #34d399;
+          --emerald-soft: rgba(52, 211, 153, 0.14);
+          --amber: #fbbf24;
+          --amber-soft: rgba(251, 191, 36, 0.14);
+          --violet: #a78bfa;
+          --violet-soft: rgba(167, 139, 250, 0.14);
+          --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.25);
+          --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.4), 0 16px 36px rgba(96, 165, 250, 0.14);
         }
       }
+
+      :root[data-theme="dark"] {
+        --bg: #0b0f17;
+        --bg-elev: #111827;
+        --bg-subtle: #182234;
+        --fg: #f1f5f9;
+        --fg-soft: #cbd5e1;
+        --muted: #94a3b8;
+        --line: #1f2937;
+        --line-strong: #334155;
+        --accent: #60a5fa;
+        --accent-soft: rgba(96, 165, 250, 0.14);
+        --accent-fg: #93c5fd;
+        --emerald: #34d399;
+        --emerald-soft: rgba(52, 211, 153, 0.14);
+        --amber: #fbbf24;
+        --amber-soft: rgba(251, 191, 36, 0.14);
+        --violet: #a78bfa;
+        --violet-soft: rgba(167, 139, 250, 0.14);
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 8px 24px rgba(0, 0, 0, 0.25);
+        --shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.4), 0 16px 36px rgba(96, 165, 250, 0.14);
+      }
+
       * {
         box-sizing: border-box;
       }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
       body {
         margin: 0;
-        background: var(--bg);
+        background:
+          radial-gradient(900px 420px at 12% -6%, var(--accent-soft), transparent 62%),
+          radial-gradient(760px 380px at 90% -8%, var(--violet-soft), transparent 58%),
+          var(--bg);
         color: var(--fg);
-        font: 16px/1.65 ui-sans-serif, -apple-system, "Segoe UI", Roboto,
-          "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+        font: 15px/1.65 ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        -webkit-font-smoothing: antialiased;
       }
-      .wrap {
-        max-width: 820px;
-        margin: 0 auto;
-        padding: 56px 20px 72px;
-      }
-      header h1 {
-        font-size: clamp(28px, 5vw, 40px);
-        margin: 0 0 8px;
-        letter-spacing: -0.02em;
-      }
-      header p {
-        color: var(--muted);
-        margin: 0;
-        max-width: 62ch;
-      }
-      h2 {
-        font-size: 15px;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-        color: var(--muted);
-        margin: 44px 0 14px;
-      }
+
       a {
         color: var(--accent);
         text-decoration: none;
       }
+
       a:hover {
         text-decoration: underline;
       }
-      ul.links {
-        list-style: none;
-        padding: 0;
-        margin: 22px 0 0;
+
+      .container {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 24px 20px 80px;
+      }
+
+      /* Top bar */
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 0 28px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 700;
+        color: var(--fg);
+        letter-spacing: -0.02em;
+        font-size: 16px;
+      }
+
+      .brand-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, var(--accent), var(--violet));
+        box-shadow: 0 0 0 4px var(--accent-soft);
+      }
+
+      .controls {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .btn-pill {
+        appearance: none;
+        border: 1px solid var(--line);
+        background: var(--bg-elev);
+        color: var(--fg);
+        border-radius: 999px;
+        padding: 6px 13px;
+        font: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        transition: border-color 0.16s ease, background 0.16s ease, transform 0.12s ease;
+      }
+
+      .btn-pill:hover {
+        border-color: var(--accent);
+        background: var(--bg-subtle);
+      }
+
+      /* Hero */
+      .hero {
+        background: var(--bg-elev);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 34px 32px;
+        box-shadow: var(--shadow);
+        margin-bottom: 30px;
+      }
+
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12.5px;
+        font-weight: 600;
+        color: var(--accent-fg);
+        background: var(--accent-soft);
+        padding: 4px 12px;
+        border-radius: 999px;
+        margin-bottom: 14px;
+      }
+
+      .hero h1 {
+        margin: 0 0 10px;
+        font-size: clamp(28px, 4.4vw, 40px);
+        line-height: 1.18;
+        letter-spacing: -0.03em;
+      }
+
+      .hero h1 .handle {
+        color: var(--muted);
+        font-weight: 500;
+        font-size: 0.62em;
+        margin-left: 8px;
+      }
+
+      .hero-desc {
+        margin: 0;
+        max-width: 72ch;
+        color: var(--fg-soft);
+        font-size: 15.5px;
+      }
+
+      .hero-actions {
         display: flex;
         flex-wrap: wrap;
         gap: 10px;
+        margin-top: 22px;
       }
-      ul.links a {
-        display: inline-block;
-        padding: 8px 14px;
+
+      .cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 9px 16px;
+        border-radius: 10px;
+        font-size: 13.5px;
+        font-weight: 600;
         border: 1px solid var(--line);
-        border-radius: 999px;
-        background: var(--card);
+        background: var(--bg-subtle);
         color: var(--fg);
+        transition: border-color 0.16s ease, transform 0.14s ease, background 0.16s ease;
       }
-      .grid {
-        display: grid;
-        gap: 12px;
-        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-      }
-      .card {
-        display: block;
-        border: 1px solid var(--line);
-        border-radius: 12px;
-        background: var(--card);
-        padding: 14px 16px;
-        color: var(--fg);
-      }
-      .card:hover {
+
+      .cta:hover {
         text-decoration: none;
         border-color: var(--accent);
+        transform: translateY(-1px);
       }
-      .card strong {
-        display: block;
-        font-size: 15px;
-        margin-bottom: 4px;
+
+      .cta.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
       }
-      .card span {
-        color: var(--muted);
-        font-size: 13.5px;
+
+      .cta.primary:hover {
+        filter: brightness(1.06);
       }
-      footer {
-        margin-top: 48px;
-        color: var(--muted);
-        font-size: 13.5px;
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 26px;
+        padding-top: 22px;
         border-top: 1px solid var(--line);
-        padding-top: 16px;
+      }
+
+      .stat {
+        padding: 10px 12px;
+        border-radius: 12px;
+        background: var(--bg-subtle);
+      }
+
+      .stat strong {
+        display: block;
+        font-size: 19px;
+        letter-spacing: -0.02em;
+        color: var(--fg);
+      }
+
+      .stat span {
+        font-size: 12.5px;
+        color: var(--muted);
+      }
+
+      /* Section headers */
+      .section-head {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin: 34px 0 16px;
+      }
+
+      .section-head h2 {
+        margin: 0;
+        font-size: 19px;
+        letter-spacing: -0.02em;
+      }
+
+      .section-head p {
+        margin: 3px 0 0;
+        font-size: 13.5px;
+        color: var(--muted);
+      }
+
+      /* Filter toolbar */
+      .toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .tabs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .tab {
+        appearance: none;
+        border: 1px solid var(--line);
+        background: var(--bg-elev);
+        color: var(--fg-soft);
+        padding: 7px 13px;
+        border-radius: 999px;
+        font: inherit;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+
+      .tab:hover {
+        border-color: var(--accent);
+        color: var(--fg);
+      }
+
+      .tab.active {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+
+      .tab .count {
+        opacity: 0.78;
+        font-size: 11.5px;
+        margin-left: 4px;
+      }
+
+      .search-box {
+        position: relative;
+        min-width: 220px;
+        flex: 0 1 270px;
+      }
+
+      .search-box input {
+        width: 100%;
+        padding: 8px 14px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        background: var(--bg-elev);
+        color: var(--fg);
+        font: inherit;
+        font-size: 13.5px;
+        outline: none;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+
+      .search-box input:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 3px var(--accent-soft);
+      }
+
+      /* Project grids */
+      .grid {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      }
+
+      .grid.featured {
+        grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      }
+
+      .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 12px;
+        background: var(--bg-elev);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 18px 18px 16px;
+        box-shadow: var(--shadow);
+        transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+      }
+
+      .card:hover {
+        border-color: var(--accent);
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .card.spotlight {
+        border-top: 3px solid var(--accent);
+      }
+
+      .card-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .card-title {
+        font-size: 15.5px;
+        font-weight: 700;
+        color: var(--fg);
+        line-height: 1.35;
+        word-break: break-word;
+      }
+
+      .card-title:hover {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      .badge {
+        flex-shrink: 0;
+        font-size: 11px;
+        font-weight: 600;
+        padding: 2px 8px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+
+      .badge.blue { background: var(--accent-soft); color: var(--accent-fg); }
+      .badge.green { background: var(--emerald-soft); color: var(--emerald); }
+      .badge.amber { background: var(--amber-soft); color: var(--amber); }
+      .badge.violet { background: var(--violet-soft); color: var(--violet); }
+
+      .card-desc {
+        margin: 8px 0 0;
+        font-size: 13.5px;
+        color: var(--fg-soft);
+        line-height: 1.55;
+      }
+
+      .card-foot {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+        padding-top: 10px;
+        border-top: 1px solid var(--line);
+      }
+
+      .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+
+      .tag {
+        font-size: 11.5px;
+        color: var(--muted);
+        background: var(--bg-subtle);
+        padding: 2px 8px;
+        border-radius: 6px;
+      }
+
+      .card-links {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 12.5px;
+        font-weight: 600;
+      }
+
+      .empty-state {
+        text-align: center;
+        padding: 40px 16px;
+        color: var(--muted);
+        border: 1px dashed var(--line-strong);
+        border-radius: var(--radius);
+        display: none;
+      }
+
+      /* Footer */
+      footer {
+        margin-top: 56px;
+        padding-top: 20px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      @media (max-width: 720px) {
+        .hero {
+          padding: 24px 20px;
+        }
+        .stats {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+        .grid,
+        .grid.featured {
+          grid-template-columns: 1fr;
+        }
       }
     </style>
   </head>
   <body>
-    <div class="wrap">
-      <header>
-        <h1>Eric-YHS</h1>
-        <p>
-          Working on machine learning systems: molecular graph generation and
-          representation learning, LLM agents, and interactive web tooling.
+    <div class="container">
+      <nav class="topbar">
+        <a class="brand" href="https://eric-yhs.github.io">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Eric-YHS</span>
+        </a>
+        <div class="controls">
+          <button id="lang-toggle" class="btn-pill" type="button" aria-label="Toggle language">
+            中文 / EN
+          </button>
+          <button id="theme-toggle" class="btn-pill" type="button" aria-label="Toggle theme">
+            Theme
+          </button>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <div class="hero-eyebrow" data-i18n="eyebrow">
+          CS @ Sun Yat-sen University · Guangzhou, China
+        </div>
+        <h1>
+          Jiahai Huang <span class="handle">@Eric-YHS</span>
+        </h1>
+        <p class="hero-desc" data-i18n="bio">
+          Researching AI for Science (molecular graph generation &amp; representation learning),
+          building LLM agents &amp; multimodal systems, and shipping full-stack products and high-performance C++/CUDA solvers.
         </p>
-        <ul class="links">
-          <li><a href="https://github.com/Eric-YHS">GitHub</a></li>
-          <li><a href="https://github.com/Eric-YHS?tab=repositories">All repositories</a></li>
-        </ul>
+        <div class="hero-actions">
+          <a class="cta primary" href="https://github.com/Eric-YHS">
+            <span data-i18n="btn_github">GitHub Profile</span>
+          </a>
+          <a class="cta" href="https://github.com/Eric-YHS?tab=repositories">
+            <span data-i18n="btn_repos">All Repositories</span>
+          </a>
+          <a class="cta" href="http://xiaoeduhub.online">
+            <span data-i18n="btn_demo">Live Demo · Exam Platform</span>
+          </a>
+          <a class="cta" href="mailto:huangjh359@mail2.sysu.edu.cn">
+            <span data-i18n="btn_email">Email Me</span>
+          </a>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <strong>30+</strong>
+            <span data-i18n="stat_repos">Public Repositories</span>
+          </div>
+          <div class="stat">
+            <strong>5 Tracks</strong>
+            <span data-i18n="stat_tracks">AI4S · Agents · Full-Stack · Systems · Comp</span>
+          </div>
+          <div class="stat">
+            <strong>0.898 / #1</strong>
+            <span data-i18n="stat_quant">BigQuant CSI 300 Factor Team Peak</span>
+          </div>
+          <div class="stat">
+            <strong>Rank 21</strong>
+            <span data-i18n="stat_imc">IMC 2026 C++/CUDA Mesh Simplification</span>
+          </div>
+        </div>
       </header>
 
-      <h2>Selected projects</h2>
-      <div class="grid">
-        <a class="card" href="https://github.com/Eric-YHS/RetroBridge">
-          <strong>RetroBridge</strong>
-          <span>Retrosynthesis as continuous-to-discrete diffusion in a latent graph space.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/RGR">
-          <strong>RGR</strong>
-          <span>Latent-alignment-guided graph generation for retrosynthesis.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/RARB_plus">
-          <strong>RARB_plus</strong>
-          <span>Retrieval-augmented graph generation with weighted fingerprint retrieval and reranking.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/MolMSAE">
-          <strong>MolMSAE</strong>
-          <span>Multi-scale latent representation learning and autoencoding for molecular graphs.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/GraphEncoder">
-          <strong>GraphEncoder</strong>
-          <span>Encoder-side experiments for 3D molecular property prediction and diffusion.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/ClawFlow">
-          <strong>ClawFlow</strong>
-          <span>Lightweight agent runtime / AgentOS kernel prototype.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/BiasBench">
-          <strong>BiasBench</strong>
-          <span>Next.js leaderboard prototype for LLM answer-bias evaluation.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/RGL">
-          <strong>RGL</strong>
-          <span>Interactive 3D traffic-light experiment site built with Three.js and Vite.</span>
-        </a>
-        <a class="card" href="https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program">
-          <strong>Postgraduate Exam Mini Program</strong>
-          <span>WeChat mini program for exam preparation and related learning services.</span>
-        </a>
-      </div>
+      <section aria-labelledby="featured-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="featured-heading" data-i18n="featured_title">Featured Flagships</h2>
+            <p data-i18n="featured_sub">
+              Six representative projects across research depth, AI engineering, full-stack delivery, and competitive optimization.
+            </p>
+          </div>
+        </div>
+        <div id="featured-grid" class="grid featured"></div>
+      </section>
+
+      <section aria-labelledby="all-heading">
+        <div class="section-head">
+          <div>
+            <h2 id="all-heading" data-i18n="all_title">Project Directory by Track</h2>
+            <p data-i18n="all_sub">
+              Filter by domain or search by keyword, language, or framework to find the exact work you need.
+            </p>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div id="track-tabs" class="tabs" role="tablist"></div>
+          <div class="search-box">
+            <input
+              id="search-input"
+              type="search"
+              placeholder="Search projects, tech stack..."
+              aria-label="Search projects"
+            />
+          </div>
+        </div>
+
+        <div id="projects-grid" class="grid"></div>
+        <div id="empty-state" class="empty-state" data-i18n="empty">
+          No matching projects found. Try another keyword or switch track.
+        </div>
+      </section>
 
       <footer>
-        Hosted on GitHub Pages · <a href="https://ericyhs.me">ericyhs.me</a>
+        <span>
+          © Jiahai Huang (<a href="https://github.com/Eric-YHS">Eric-YHS</a>) · Hosted on GitHub Pages
+        </span>
+        <span data-i18n="footer_note">
+          Single-file, zero-dependency static portfolio · Light &amp; Dark ready
+        </span>
       </footer>
     </div>
+
+    <noscript>
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <ul>
+          <li><a href="https://github.com/Eric-YHS/MolMSAE">MolMSAE</a> — Multi-scale molecular graph representation learning &amp; autoencoding.</li>
+          <li><a href="https://github.com/Eric-YHS/GraphEncoder">GraphEncoder</a> — Shape-aware 3D molecular encoders &amp; 3D diffusion.</li>
+          <li><a href="https://github.com/Eric-YHS/RARB_plus">RARB_plus</a> — Retrieval-augmented graph generation for retrosynthesis.</li>
+          <li><a href="https://github.com/Eric-YHS/RS-MLLM">RS-MLLM</a> — Remote-sensing multimodal LLM with Multi-LoRA routing.</li>
+          <li><a href="https://github.com/Eric-YHS/ClawFlow">ClawFlow</a> — Lightweight Agent Runtime / AgentOS Kernel.</li>
+          <li><a href="https://github.com/Eric-YHS/Postgraduate-Entrance-Exam-Mini-Program">Postgraduate Exam Mini Program</a> — Full-stack exam prep platform.</li>
+          <li><a href="https://github.com/Eric-YHS/BigQuant">BigQuant</a> — CSI 300 15-min quantitative factor research.</li>
+          <li><a href="https://github.com/Eric-YHS/IMC">IMC</a> — IMC 2026 C++/CUDA 3D mesh simplification solver.</li>
+        </ul>
+      </div>
+    </noscript>
+
+    <script>
+      (function () {
+        var I18N = {
+          en: {
+            eyebrow: "CS @ Sun Yat-sen University · Guangzhou, China",
+            bio: "Researching AI for Science (molecular graph generation & representation learning), building LLM agents & multimodal systems, and shipping full-stack products and high-performance C++/CUDA solvers.",
+            btn_github: "GitHub Profile",
+            btn_repos: "All Repositories",
+            btn_demo: "Live Demo · Exam Platform",
+            btn_email: "Email Me",
+            stat_repos: "Public Repositories",
+            stat_tracks: "AI4S · Agents · Full-Stack · Systems · Comp",
+            stat_quant: "BigQuant CSI 300 Factor Team Peak",
+            stat_imc: "IMC 2026 C++/CUDA Mesh Simplification",
+            featured_title: "Featured Flagships",
+            featured_sub: "Six representative projects across research depth, AI engineering, full-stack delivery, and competitive optimization.",
+            all_title: "Project Directory by Track",
+            all_sub: "Filter by domain or search by keyword, language, or framework to find the exact work you need.",
+            empty: "No matching projects found. Try another keyword or switch track.",
+            footer_note: "Single-file, zero-dependency static portfolio · Light & Dark ready",
+            search_ph: "Search projects, tech stack...",
+            view_repo: "Code →",
+            view_demo: "Demo ↗",
+            theme_btn: "Theme",
+            lang_btn: "中文",
+            tracks: {
+              all: "All",
+              ai4s: "AI4S & Molecular",
+              llm: "LLM & Agents",
+              fullstack: "Full-Stack & Web",
+              systems: "Systems & ML",
+              comp: "Competitions",
+              notes: "Notes & Site"
+            }
+          },
+          zh: {
+            eyebrow: "中山大学计算机（SYSU）· 中国广州",
+            bio: "专注 AI for Science（分子图生成与表征学习）、大模型智能体与多模态系统研发，同时具备全栈产品交付与 C++/CUDA 高性能算法实战经验。",
+            btn_github: "GitHub 主页",
+            btn_repos: "全部仓库",
+            btn_demo: "在线演示 · 研途总控台",
+            btn_email: "联系邮箱",
+            stat_repos: "个公开项目仓库",
+            stat_tracks: "科研 · 智能体 · 全栈 · 系统 · 竞赛五大方向",
+            stat_quant: "智量未来量化因子赛团队峰值排名",
+            stat_imc: "IMC 2026 C++/CUDA 网格简化排名",
+            featured_title: "精选代表作",
+            featured_sub: "覆盖科研深度、多模态/智能体工程、全栈落地与算法竞赛的 6 个核心项目。",
+            all_title: "分赛道项目总览",
+            all_sub: "按方向一键筛选，或输入技术栈/关键词快速定位你感兴趣的项目。",
+            empty: "没有匹配的项目，请换个关键词或切换分类试试。",
+            footer_note: "单文件零依赖静态作品集 · 自动适配浅色与深色模式",
+            search_ph: "搜索项目名、中文描述、技术栈...",
+            view_repo: "源码 →",
+            view_demo: "演示 ↗",
+            theme_btn: "切换主题",
+            lang_btn: "English",
+            tracks: {
+              all: "全部",
+              ai4s: "AI4S / 分子图",
+              llm: "大模型 / Agent",
+              fullstack: "全栈与交互",
+              systems: "系统与工业 ML",
+              comp: "硬核竞赛",
+              notes: "笔记与站点"
+            }
+          }
+        };
+
+        var PROJECTS = [
+          // Track: ai4s
+          {
+            repo: "MolMSAE",
+            title: { en: "MolMSAE", zh: "MolMSAE · 分子图多尺度自编码器" },
+            track: "ai4s",
+            featured: true,
+            badge: { en: "Research", zh: "核心科研", cls: "violet" },
+            desc: {
+              en: "Multi-scale latent representation learning and autoencoding for molecular graphs with chemically structured latent roles.",
+              zh: "面向分子图的多尺度表征学习与自编码器，将片段清单、片段拓扑与片段内结构解耦到专用隐变量，含完整测试与 CI。"
+            },
+            tags: ["Python", "PyTorch", "Graph Autoencoder", "AI4S"]
+          },
+          {
+            repo: "RARB_plus",
+            title: { en: "RARB_plus", zh: "RARB_plus · 检索增强逆合成生成" },
+            track: "ai4s",
+            featured: true,
+            badge: { en: "AI4S", zh: "逆合成研究", cls: "violet" },
+            desc: {
+              en: "Retrieval-augmented retrosynthesis graph generation featuring multi-center weighted fingerprint retrieval, condition injection, and learned reranking.",
+              zh: "检索增强的逆合成图生成框架，集成 BRICS 多中心加权指纹检索、检索条件注入、多任务学习与候选重排。"
+            },
+            tags: ["Python", "Diffusion", "Graph Transformer", "RAG"]
+          },
+          {
+            repo: "GraphEncoder",
+            title: { en: "GraphEncoder", zh: "GraphEncoder · 3D 分子编码与扩散" },
+            track: "ai4s",
+            featured: false,
+            badge: { en: "3D Mol", zh: "3D 分子", cls: "violet" },
+            desc: {
+              en: "Shape-aware 3D molecular encoders (CLS-Graphormer with PEARL bias & EGNN) for representation probing and 3D coordinate diffusion.",
+              zh: "几何感知 3D 分子图编码器（Graphormer/PEARL/EGNN），用于下游性质表征探测与 3D 分子/蛋白口袋扩散生成。"
+            },
+            tags: ["Python", "PyTorch", "Graphormer", "EGNN"]
+          },
+          {
+            repo: "RGR",
+            title: { en: "RGR", zh: "RGR · 表征对齐逆合成图生成" },
+            track: "ai4s",
+            featured: false,
+            desc: {
+              en: "Retrosynthesis graph generation built on Markov-bridge diffusion with offline teacher representation alignment heads.",
+              zh: "基于马尔可夫桥扩散框架的逆合成图生成，引入离线教师表征对齐与余弦相似度调度分支。"
+            },
+            tags: ["Python", "PyTorch", "Markov Bridge", "Alignment"]
+          },
+          {
+            repo: "Representation-Guided-Discrete-Molecular-Graph-Retrosynthesis",
+            title: { en: "GRG Retrosynthesis", zh: "GRG · 表征引导离散分子图逆合成" },
+            track: "ai4s",
+            featured: false,
+            desc: {
+              en: "Single-step retrosynthesis modeling discrete reactant graphs guided by pretrained teacher encoders such as Uni-RXN.",
+              zh: "利用 Uni-RXN 等预训练教师编码器进行表征引导的离散分子图单步逆合成生成与轨迹分析。"
+            },
+            tags: ["Python", "PyTorch", "RDKit", "Uni-RXN"]
+          },
+          {
+            repo: "RetroBridge",
+            title: { en: "RetroBridge", zh: "RetroBridge · 马尔可夫桥逆合成" },
+            track: "ai4s",
+            featured: false,
+            desc: {
+              en: "Retrosynthesis as continuous-to-discrete diffusion in a latent graph space via Markov Bridge modeling.",
+              zh: "基于隐空间马尔可夫桥扩散模型的单步逆合成生成代码库。"
+            },
+            tags: ["Python", "PyTorch", "Graph Transformer", "Diffusion"]
+          },
+
+          // Track: llm
+          {
+            repo: "RS-MLLM",
+            title: { en: "RS-MLLM", zh: "RS-MLLM · 遥感多模态大模型系统" },
+            track: "llm",
+            featured: true,
+            badge: { en: "★ 3 · MLLM", zh: "★ 3 · 多模态", cls: "blue" },
+            desc: {
+              en: "Remote-sensing 4B multimodal LLM analysis system with Multi-LoRA dynamic adapter selection and Yaogan-Chat QA backend.",
+              zh: "基于 4B 多模态大模型的遥感影像智能分析系统，内置 Multi-LoRA 动态路由与 Yaogan-Chat 问答后端，含动态演示。"
+            },
+            tags: ["Python", "Multimodal LLM", "Multi-LoRA", "Docker"]
+          },
+          {
+            repo: "ClawFlow",
+            title: { en: "ClawFlow", zh: "ClawFlow · 轻量级 AgentOS 内核" },
+            track: "llm",
+            featured: true,
+            badge: { en: "Agent Runtime", zh: "智能体内核", cls: "blue" },
+            desc: {
+              en: "Lightweight Agent Runtime / AgentOS Kernel providing workflow orchestration, checkpoint/resume, tool sandbox, governance, memory & observability.",
+              zh: "下一代个人智能体运行时内核，提供工作流编排、断点续跑、工具沙箱、权限治理、记忆层、回放观测与多智能体协作。"
+            },
+            tags: ["Python", "AgentOS", "Orchestration", "Docker"]
+          },
+          {
+            repo: "ZhiYun-Box",
+            title: { en: "ZhiYun-Box", zh: "智云盒 · 持续跟踪与取证 Agent" },
+            track: "llm",
+            featured: false,
+            desc: {
+              en: "Autonomous project-tracking agent built on QwenPaw, ReMe BM25 memory, and APScheduler to verify announcements with source provenance.",
+              zh: "基于 QwenPaw、ReMe 本地 BM25 记忆与 APScheduler 的持续项目跟踪智能体，自动核对公告原文并按条件触发提醒。"
+            },
+            tags: ["Python", "AI Agent", "BM25", "SQLite"]
+          },
+          {
+            repo: "MeetingSTT",
+            title: { en: "MeetingSTT", zh: "会议记录助手 · 语音转写与多 Agent 纪要" },
+            track: "llm",
+            featured: false,
+            desc: {
+              en: "Desktop meeting assistant with automatic multi-ASR fallback (Tencent / DashScope / local faster-whisper) and a multi-agent minutes pipeline.",
+              zh: "本地桌面会议记录工具，支持多云+本地 Whisper 自动降级转写，以及清洗、纲要、待办、纪要的多 Agent 流水线。"
+            },
+            tags: ["Python", "Faster-Whisper", "Multi-Agent", "ASR"]
+          },
+          {
+            repo: "MeetingSTT-models",
+            title: { en: "MeetingSTT-models", zh: "MeetingSTT-models · 本地 ASR 模型清单" },
+            track: "llm",
+            featured: false,
+            desc: {
+              en: "Published Whisper model release manifests, checksum verification tooling, and downloadable assets for MeetingSTT.",
+              zh: "为 MeetingSTT 客户端提供本地 Whisper 模型权重分发清单、校验与 GitHub Releases 资产管理。"
+            },
+            tags: ["Python", "Whisper", "Manifest", "Releases"]
+          },
+          {
+            repo: "CWZX",
+            title: { en: "CWZX · Financial Intelligence", zh: "财闻智析 · 智能金融决策 RAG 平台" },
+            track: "llm",
+            featured: false,
+            badge: { en: "FinTech RAG", zh: "金融 RAG", cls: "blue" },
+            desc: {
+              en: "Smart financial intelligence platform integrating real-time stock APIs, news sentiment analysis, multi-LLM advisory, RAG & ElasticSearch.",
+              zh: "集实时股票行情、新闻情绪分析、多模型金融投顾助手、RAG 知识库与 ElasticSearch 全文检索于一体的金融决策平台。"
+            },
+            tags: ["Python", "FastAPI", "RAG", "ElasticSearch"]
+          },
+          {
+            repo: "BiasBench",
+            title: { en: "BiasBench", zh: "BiasBench · 大模型偏见评测榜单" },
+            track: "llm",
+            featured: false,
+            desc: {
+              en: "Next.js App Router leaderboard prototype for evaluating multi-dimensional answer bias across large language models.",
+              zh: "基于 Next.js App Router 的大模型回答偏见多维评测榜单原型，支持总榜、分维度榜与模型详情页。"
+            },
+            tags: ["TypeScript", "Next.js", "LLM Eval", "Leaderboard"]
+          },
+          {
+            repo: "science-pop",
+            title: { en: "science-pop", zh: "science-pop · 学术论文自动科普后端" },
+            track: "llm",
+            featured: false,
+            desc: {
+              en: "Async FastAPI backend crawling arXiv/PubMed papers and running LLM rewriting & illustration workflows with PostgreSQL + Alembic.",
+              zh: "定时抓取 arXiv/PubMed 论文并调用 LLM 工作流自动生成科普图文资产的异步 FastAPI 后端服务。"
+            },
+            tags: ["Python", "FastAPI", "PostgreSQL", "Alembic"]
+          },
+
+          // Track: fullstack
+          {
+            repo: "Postgraduate-Entrance-Exam-Mini-Program",
+            title: { en: "Postgraduate Exam Platform", zh: "研途总控台 · 考研全栈学习平台" },
+            track: "fullstack",
+            featured: true,
+            badge: { en: "Live Demo · 94 Commits", zh: "在线演示 · 94 Commits", cls: "green" },
+            demo: "http://xiaoeduhub.online",
+            desc: {
+              en: "Full-stack exam-prep LMS spanning Web & WeChat Mini Program with 3 roles, WebRTC live Q&A, courses, question bank, forum & AI tutor.",
+              zh: "围绕考研规划打造的 Web + 原生微信小程序全栈教学平台，涵盖三角色管理、WebRTC 直播答疑、录播题库、论坛与 AI 辅导。"
+            },
+            tags: ["Express 5", "WebRTC", "WeChat MiniProgram", "SQLite"]
+          },
+          {
+            repo: "unsigned-verdict",
+            title: { en: "The Unsigned Verdict", zh: "未签的判决 · 零依赖 AI 推理游戏" },
+            track: "fullstack",
+            featured: false,
+            badge: { en: "Zero-Dep", zh: "零依赖", cls: "green" },
+            desc: {
+              en: "Zero-dependency Gothic AI narrative mystery game built with vanilla Web, Node.js, SQLite, rule engine, and LLM-driven adversarial NPCs.",
+              zh: "原生 Web + Node.js + SQLite 零生产依赖实现的哥特风 AI 叙事推理游戏，内置四天三晚规则引擎与多结局对峙机制。"
+            },
+            tags: ["Node.js", "SQLite", "Vanilla JS", "AI Game"]
+          },
+          {
+            repo: "RGL",
+            title: { en: "RGL · 3D Traffic Experiment", zh: "RGL · 红绿灯行为 3D 交互实验" },
+            track: "fullstack",
+            featured: false,
+            desc: {
+              en: "Interactive 3D urban pedestrian traffic-light behavioral experiment site built with Three.js, Vite, TypeScript, PBR assets & XLSX export.",
+              zh: "基于 Three.js + Vite + TypeScript 的城市场景行人过街信号实验平台，支持实验事件记录与 Excel 导出。"
+            },
+            tags: ["TypeScript", "Three.js", "WebGL", "Vite"]
+          },
+          {
+            repo: "Software-Engineering",
+            title: { en: "Fresh Food Group Buying", zh: "社区生鲜团购全栈系统" },
+            track: "fullstack",
+            featured: false,
+            badge: { en: "★ 2", zh: "★ 2", cls: "green" },
+            desc: {
+              en: "Multi-role community group-buying monorepo with React 19 + Vite client, Express 5 + PostgreSQL core API, and parallel Spring Boot service.",
+              zh: "支持客户下单、团长分单、管理员运营的三角色社区生鲜团购系统，涵盖 React 19、Express 5、PostgreSQL 存储过程与 Spring Boot。"
+            },
+            tags: ["React 19", "Express 5", "PostgreSQL", "Spring Boot"]
+          },
+
+          // Track: systems
+          {
+            repo: "Gateway",
+            title: { en: "GatewayDemo.Legacy", zh: "Gateway · 企业内网 IIS 设备授权网关" },
+            track: "systems",
+            featured: false,
+            desc: {
+              en: "Enterprise IIS reverse proxy & device-authorization gateway (.NET Framework 4.7.2 + SQLite) protecting legacy ERP/SPA apps with WebSocket support.",
+              zh: "面向企业内网老系统（ERP/SPA）的 IIS 反向代理与多端设备授权网关，支持主机/路径归属、审批后台与 WebSocket 透传。"
+            },
+            tags: ["C#", ".NET 4.7.2", "IIS", "Reverse Proxy"]
+          },
+          {
+            repo: "Valid_Page",
+            title: { en: "Unified Auth Gateway (YARP)", zh: "Valid_Page · 现代版 YARP 认证网关" },
+            track: "systems",
+            featured: false,
+            desc: {
+              en: "Modern ASP.NET Core + YARP reverse-proxy gateway featuring server-issued browser credentials, HMAC-SHA256 anti-replay APP signing & Docker.",
+              zh: "基于 ASP.NET Core + YARP + EF Core 的现代统一认证网关，支持设备凭据签发、HMAC-SHA256 防重放与容器化隔离部署。"
+            },
+            tags: ["C#", "ASP.NET Core", "YARP", "Docker"]
+          },
+          {
+            repo: "waste-incineration",
+            title: { en: "Steam Flow Forecasting", zh: "工业垃圾焚烧主蒸汽流量 TCN 预测" },
+            track: "systems",
+            featured: false,
+            desc: {
+              en: "Multi-horizon (1/2/3/5 min) lightweight multi-output TCN forecasting for industrial waste-incineration steam flow (~1.72 ms CPU inference).",
+              zh: "面向工业焚烧炉 12 测点时序数据的多预测期（1–5 分钟）轻量 TCN 流量预测模型，双线程 CPU 推理仅 1.72 ms。"
+            },
+            tags: ["Python", "PyTorch", "TCN", "Time Series"]
+          },
+          {
+            repo: "Action-Recognition",
+            title: { en: "Action-Recognition", zh: "健身动作识别原型（姿态 + IMU）" },
+            track: "systems",
+            featured: false,
+            desc: {
+              en: "Indoor fitness action recognition prototype using MediaPipe 17-keypoint 3D pose normalization, smoothing & template matching plus IMU references.",
+              zh: "基于 MediaPipe 3D 关键点坐标归一化、平滑与模板匹配的室内健身动作检测原型，附带手机六轴传感器参考实现。"
+            },
+            tags: ["Python", "MediaPipe", "Pose Estimation", "CV"]
+          },
+
+          // Track: comp
+          {
+            repo: "BigQuant",
+            title: { en: "BigQuant · Quant Factor Research", zh: "智量未来 · 沪深 300 量化因子研究" },
+            track: "comp",
+            featured: true,
+            badge: { en: "0.898 · #1 Peak", zh: "公榜 0.898 · 团队第 1", cls: "amber" },
+            desc: {
+              en: "CSI 300 15-minute alpha factor research & tree/ranking ML pipeline for the GIFP BigQuant competition (180 commits, 0.898 public score).",
+              zh: "GIFP BigQuant 量化赛 15 分钟级因子挖掘与机器学习建模流水线（180 commits），正式公榜综合分 0.898，团队一度排名第 1。"
+            },
+            tags: ["Python", "Jupyter", "Quant Finance", "Alpha Factors"]
+          },
+          {
+            repo: "IMC",
+            title: { en: "IMC 2026 · Mesh Simplification", zh: "IMC 2026 · 高性能 3D 网格简化" },
+            track: "comp",
+            featured: false,
+            badge: { en: "Kattis 76.14 · Rank 21", zh: "Kattis 76.14 · 第 21 名", cls: "amber" },
+            desc: {
+              en: "High-performance C++/CUDA 3D triangle mesh simplification solver (QEM & perceptual/geometric constraints) for IMC 2026 Problem B.",
+              zh: "IMC 2026 Problem B 高性能 C++/CUDA 三角网格简化求解器，围绕 QEM 与几何感知约束持续迭代至 Kattis 76.14 分（第 21 名）。"
+            },
+            tags: ["C++", "CUDA", "Geometry", "QEM"]
+          },
+          {
+            repo: "Quantum-Computing",
+            title: { en: "Noise-Adaptive Quantum Compiler", zh: "噪声自适应 NISQ 量子编译器" },
+            track: "comp",
+            featured: false,
+            desc: {
+              en: "Noise-adaptive NISQ quantum circuit compiler optimizing mapping & fidelity across Cirq noisy sampling and Stim Clifford tracks.",
+              zh: "面向 NISQ 噪声后端的量子线路编译映射挑战赛方案，兼顾 Cirq 通用线路与 Stim Clifford 压力测试双赛道。"
+            },
+            tags: ["Python", "Cirq", "Stim", "Quantum"]
+          },
+          {
+            repo: "Tencent-KaiWu",
+            title: { en: "Tencent KaiWu · Canyon Hunt DRL", zh: "腾讯开悟 · 峡谷追猎强化学习" },
+            track: "comp",
+            featured: false,
+            desc: {
+              en: "Deep reinforcement learning agents (PPO & custom DRL with 16-action move+flash space) built on Tencent KaiwuDRL.",
+              zh: "基于腾讯开悟 KaiwuDRL 框架的「峡谷追猎」赛题智能体，覆盖特征工程、16 维移动+闪现动作空间与 PPO/自定义算法。"
+            },
+            tags: ["Python", "KaiwuDRL", "PPO", "RL"]
+          },
+          {
+            repo: "seekdb-amd-competition",
+            title: { en: "SeekDB · 2026 Database Comp", zh: "SeekDB · 2026 数据库大赛分支" },
+            track: "comp",
+            featured: false,
+            desc: {
+              en: "2026 Database & AMD Competition fork of OceanBase SeekDB, an AI-native search database unifying vector, text & structured data.",
+              zh: "2026 数据库大赛 / AMD 竞赛 OceanBase SeekDB 开发分支，聚焦 AI 原生向量与混合检索引擎。"
+            },
+            tags: ["C++", "Database", "SeekDB", "Competition"]
+          },
+
+          // Track: notes
+          {
+            repo: "Eric-YHS.github.io",
+            title: { en: "Eric-YHS.github.io", zh: "个人作品集站点源码" },
+            track: "notes",
+            featured: false,
+            desc: {
+              en: "Single-file, zero-dependency bilingual personal portfolio site with instant track filters, search, and light/dark theme.",
+              zh: "当前访问的单文件零依赖双语作品集网站源码，支持赛道筛选、即时搜索与浅色/深色主题切换。"
+            },
+            tags: ["HTML", "CSS", "GitHub Pages"]
+          },
+          {
+            repo: "parallel-theory",
+            title: { en: "Parallel Programming Notes", zh: "并行程序设计与算法笔记" },
+            track: "notes",
+            featured: false,
+            desc: {
+              en: "Structured course study notes and exam checklists covering parallel hardware, Flynn taxonomy, SIMD/MIMD, cache coherence & algorithms.",
+              zh: "《并行程序设计与算法》结构化复习笔记与考点清单，涵盖并行体系结构、Cache 一致性与并行算法。"
+            },
+            tags: ["Markdown", "Parallel Computing", "Notes"]
+          },
+          {
+            repo: "Linear-Algebra",
+            title: { en: "Linear Algebra Notes", zh: "线性代数 LaTeX 复习笔记" },
+            track: "notes",
+            featured: false,
+            desc: {
+              en: "Structured Markdown & LaTeX notes on determinants, matrices, vector spaces, linear systems, eigenvalues & quadratic forms.",
+              zh: "按章节整理的线性代数 Markdown + LaTeX 推导笔记，覆盖行列式、矩阵、向量组、特征值与二次型。"
+            },
+            tags: ["Markdown", "LaTeX", "Math"]
+          },
+          {
+            repo: "Data-Structure",
+            title: { en: "Data Structure Notes", zh: "数据结构复习笔记" },
+            track: "notes",
+            featured: false,
+            desc: {
+              en: "Structured Markdown notes covering linear lists, stacks/queues, strings, trees, graphs, searching & sorting algorithms.",
+              zh: "覆盖线性表、栈队列、串、树与二叉树、图、查找与排序的数据结构结构化笔记。"
+            },
+            tags: ["Markdown", "Algorithms", "Notes"]
+          }
+        ];
+
+        var TRACK_ORDER = ["all", "ai4s", "llm", "fullstack", "systems", "comp", "notes"];
+        var state = {
+          lang: (navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en",
+          track: "all",
+          query: ""
+        };
+
+        try {
+          var savedLang = localStorage.getItem("ericyhs_lang");
+          if (savedLang === "en" || savedLang === "zh") state.lang = savedLang;
+          var savedTheme = localStorage.getItem("ericyhs_theme");
+          if (savedTheme === "dark" || savedTheme === "light") {
+            document.documentElement.setAttribute("data-theme", savedTheme);
+          }
+        } catch (e) {}
+
+        function escapeHtml(str) {
+          return String(str)
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;");
+        }
+
+        function cardHtml(p, isSpotlight) {
+          var t = I18N[state.lang];
+          var repoUrl = "https://github.com/Eric-YHS/" + p.repo;
+          var badgeHtml = p.badge
+            ? '<span class="badge ' + p.badge.cls + '">' + escapeHtml(p.badge[state.lang]) + "</span>"
+            : "";
+          var demoHtml = p.demo
+            ? '<a href="' + escapeHtml(p.demo) + '">' + escapeHtml(t.view_demo) + "</a>"
+            : "";
+          var tagsHtml = p.tags
+            .map(function (tag) {
+              return '<span class="tag">' + escapeHtml(tag) + "</span>";
+            })
+            .join("");
+
+          return (
+            '<article class="card' + (isSpotlight ? " spotlight" : "") + '">' +
+            "<div>" +
+            '<div class="card-top">' +
+            '<a class="card-title" href="' + repoUrl + '">' + escapeHtml(p.title[state.lang]) + "</a>" +
+            badgeHtml +
+            "</div>" +
+            '<p class="card-desc">' + escapeHtml(p.desc[state.lang]) + "</p>" +
+            "</div>" +
+            '<div class="card-foot">' +
+            '<div class="tags">' + tagsHtml + "</div>" +
+            '<div class="card-links">' +
+            demoHtml +
+            '<a href="' + repoUrl + '">' + escapeHtml(t.view_repo) + "</a>" +
+            "</div>" +
+            "</div>" +
+            "</article>"
+          );
+        }
+
+        function renderStaticText() {
+          var t = I18N[state.lang];
+          document.documentElement.lang = state.lang === "zh" ? "zh-CN" : "en";
+          var nodes = document.querySelectorAll("[data-i18n]");
+          for (var i = 0; i < nodes.length; i++) {
+            var key = nodes[i].getAttribute("data-i18n");
+            if (t[key]) nodes[i].textContent = t[key];
+          }
+          document.getElementById("search-input").placeholder = t.search_ph;
+          document.getElementById("lang-toggle").textContent = t.lang_btn;
+          document.getElementById("theme-toggle").textContent = t.theme_btn;
+        }
+
+        function renderTabs() {
+          var t = I18N[state.lang].tracks;
+          var html = TRACK_ORDER.map(function (id) {
+            var cnt = id === "all"
+              ? PROJECTS.length
+              : PROJECTS.filter(function (p) { return p.track === id; }).length;
+            var active = state.track === id ? " active" : "";
+            return (
+              '<button type="button" class="tab' + active + '" data-track="' + id + '" role="tab" aria-selected="' + (state.track === id) + '">' +
+              escapeHtml(t[id]) +
+              '<span class="count">' + cnt + "</span>" +
+              "</button>"
+            );
+          }).join("");
+          document.getElementById("track-tabs").innerHTML = html;
+        }
+
+        function renderFeatured() {
+          var list = PROJECTS.filter(function (p) { return p.featured; });
+          document.getElementById("featured-grid").innerHTML = list
+            .map(function (p) { return cardHtml(p, true); })
+            .join("");
+        }
+
+        function renderDirectory() {
+          var q = state.query.trim().toLowerCase();
+          var list = PROJECTS.filter(function (p) {
+            if (state.track !== "all" && p.track !== state.track) return false;
+            if (!q) return true;
+            var hay = [
+              p.repo,
+              p.title.en,
+              p.title.zh,
+              p.desc.en,
+              p.desc.zh,
+              p.tags.join(" ")
+            ].join(" ").toLowerCase();
+            return hay.indexOf(q) !== -1;
+          });
+          var grid = document.getElementById("projects-grid");
+          var empty = document.getElementById("empty-state");
+          grid.innerHTML = list.map(function (p) { return cardHtml(p, false); }).join("");
+          empty.style.display = list.length ? "none" : "block";
+        }
+
+        function renderAll() {
+          renderStaticText();
+          renderTabs();
+          renderFeatured();
+          renderDirectory();
+        }
+
+        document.getElementById("track-tabs").addEventListener("click", function (e) {
+          var btn = e.target.closest("button[data-track]");
+          if (!btn) return;
+          state.track = btn.getAttribute("data-track");
+          renderTabs();
+          renderDirectory();
+        });
+
+        document.getElementById("search-input").addEventListener("input", function (e) {
+          state.query = e.target.value;
+          renderDirectory();
+        });
+
+        document.getElementById("lang-toggle").addEventListener("click", function () {
+          state.lang = state.lang === "en" ? "zh" : "en";
+          try { localStorage.setItem("ericyhs_lang", state.lang); } catch (e) {}
+          renderAll();
+        });
+
+        document.getElementById("theme-toggle").addEventListener("click", function () {
+          var cur = document.documentElement.getAttribute("data-theme");
+          var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+          var next = cur ? (cur === "dark" ? "light" : "dark") : (prefersDark ? "light" : "dark");
+          document.documentElement.setAttribute("data-theme", next);
+          try { localStorage.setItem("ericyhs_theme", next); } catch (e) {}
+        });
+
+        renderAll();
+      })();
+    </script>
   </body>
 </html>
