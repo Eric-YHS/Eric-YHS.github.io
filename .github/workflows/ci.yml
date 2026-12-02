@@ -68,7 +68,7 @@ jobs:
 
           html = open("index.html", encoding="utf-8").read()
           href_links = set(re.findall(r'href="(https://github\.com/Eric-YHS/[^"?#]+)"', html))
-          repo_keys = set(re.findall(r'repo:\s*"([^"]+)"', html))
+          repo_keys = set(re.findall(r'\brepo:\s*"([^"]+)"', html))
           paths = set()
           for url in href_links:
               p = urlparse(url).path
